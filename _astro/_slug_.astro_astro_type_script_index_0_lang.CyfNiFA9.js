@@ -1,1 +1,0 @@
-import"./destaque.B_9mBsVo.js";import{t as e}from"./fio.Bpo6dWsz.js";document.querySelectorAll(`[data-fio]`).forEach(t=>e(t,{onda:300,amplo:24,grosso:11}));
