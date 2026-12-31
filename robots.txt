@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+# Prévia pública: indexação bloqueada até autorização de publicação do site oficial.
