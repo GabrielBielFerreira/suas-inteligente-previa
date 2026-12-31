@@ -1,0 +1,1 @@
+import{t as e}from"./fio.Bpo6dWsz.js";document.querySelectorAll(`[data-fio]`).forEach(t=>e(t));

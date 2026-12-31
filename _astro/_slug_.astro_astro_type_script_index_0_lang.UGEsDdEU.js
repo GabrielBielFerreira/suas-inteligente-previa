@@ -1,0 +1,1 @@
+import"./livros.BvrmH-_2.js";import{m as e}from"./base.ZV6MXPIo.js";var t=document.querySelector(`[data-abre]`);t&&setTimeout(()=>t.classList.add(`abriu`),e()?0:750);
