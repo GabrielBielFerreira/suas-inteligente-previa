@@ -1,4 +1,4 @@
-import{c as e,f as t,g as n,h as r,i,l as a,n as o,o as s,p as c,u as l}from"./base.7eEsPloK.js";import{a as u,c as d,n as f,o as p,r as m,s as h,t as g}from"./tres.DZaJNEAN.js";var _=Math.PI/180,v=g(`#1fae4c`),y=g(`#1769e6`),b=g(`#ffc021`),x=g(`#e5342a`),S=g(`#06204f`),C=`#version 300 es
+import{c as e,f as t,g as n,h as r,i,l as a,n as o,o as s,p as c,u as l}from"./base.7eEsPloK.js";import{a as u,c as d,n as f,o as p,r as m,s as h,t as g}from"./tres.D5i7u9cG.js";var _=Math.PI/180,v=g(`#1fae4c`),y=g(`#1769e6`),b=g(`#ffc021`),x=g(`#e5342a`),S=g(`#06204f`),C=`#version 300 es
 precision highp float; in vec2 vT; uniform float uG; uniform vec3 uA; uniform vec3 uB; uniform vec3 uL; uniform vec3 uBeira; uniform float uQ; out vec4 o;
 void main() { float r = length(vT), w = fwidth(r); if (r > 1.) discard; float a = atan(vT.y, vT.x); vec3 c = mix(uA, uB, r * r);
   float d = fract((uG - a) / 6.2831853), luz = pow(1. - d, 7.) * smoothstep(1., .96, r) * uQ; c = mix(c, vec3(.13, .72, .36), luz * .62); c = mix(c, vec3(1.), smoothstep(.004, .0, min(d, 1. - d) * r) * .8 * uQ);
